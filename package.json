@@ -1,0 +1,45 @@
+{
+  "name": "opencode-auto-ocr-image",
+  "version": "1.0.0",
+  "description": "Intelligent image/PDF handler for OpenCode — keeps FileParts for multimodal models, auto-OCR via tesseract.js for text-only models. Zero system dependencies, auto-downloads OCR language data on first use.",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "ocr",
+    "tesseract",
+    "image",
+    "multimodal",
+    "vision",
+    "pdf"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vcza5/opencode-auto-ocr-image.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.15.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "bun-types": "^1.3.14",
+    "typescript": "^6.0.3"
+  }
+}
